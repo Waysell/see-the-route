@@ -1,0 +1,1 @@
+export const PLACE_API_URL = 'https://api.sheety.co/c118c3a73a6f66f7f4ce247c212fee28/seeTheRoute/places';
